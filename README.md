@@ -2,12 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 2**
+**Total Solved: 3**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 1 |
-| Mathematics | 1 |
+| Mathematics | 2 |
 
 ## Array
 
@@ -18,5 +18,8 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220009%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Palindrome Number](https://leetcode.com/problems/palindrome-number/)
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220007%22%2C%22topic%22%3A%22Mathematics%22%7D -->
+- [Reverse Integer](https://leetcode.com/problems/reverse-integer/)
 
 <!-- DSA-GRINDHUB:END -->
