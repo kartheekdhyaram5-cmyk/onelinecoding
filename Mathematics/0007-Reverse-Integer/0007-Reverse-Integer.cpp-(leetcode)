@@ -1,0 +1,26 @@
+class Solution {
+public:
+    int reverse(int x) {
+       int reversed=0;
+       vector<int> vec;
+       while(x!=0){
+            int n=x%10;
+            vec.push_back(n);
+            x/=10;
+       }
+       for(int i=0;i<vec.size();i++){
+        cout << vec[i];
+       }
+    
+        for(int it : vec){
+            if((reversed>INT_MAX/10 || reversed<INT_MIN/10)){
+                return 0;
+            }
+            reversed = reversed * 10 + it;
+        } 
+       return reversed;
+    }
+};
+
+// INT_MAX = 2147483647
+// INT_MIN = -2147483648
