@@ -1,0 +1,20 @@
+class Solution {
+public:
+    bool isPalindrome(int x) {
+        int reversed=0,temp=x;
+        if(x<0){
+            return false;
+        }
+        while(x){
+            int a=x%10;
+            if(reversed >INT_MAX/10 || (reversed == INT_MAX/10 && a>7)) return false;
+            else if(reversed < INT_MIN/10 || (reversed == INT_MIN/10 && a<-8)) return false;
+            reversed = reversed * 10 + a;
+            x/=10;
+        }
+        if(reversed == temp){
+            return true;
+        }
+        return false;
+    }
+};
