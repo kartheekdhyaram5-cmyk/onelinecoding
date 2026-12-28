@@ -2,14 +2,17 @@
 
 ## 📊 Progress
 
-**Total Solved: 4**
+**Total Solved: 5**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 2 |
+| Array | 3 |
 | Mathematics | 2 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221672%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Richest Customer Wealth](https://leetcode.com/problems/richest-customer-wealth/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221480%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Running Sum of 1d Array](https://leetcode.com/problems/running-sum-of-1d-array/)
