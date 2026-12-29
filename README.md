@@ -2,14 +2,17 @@
 
 ## 📊 Progress
 
-**Total Solved: 7**
+**Total Solved: 8**
 
 | Topic | Solved |
 | --- | ---: |
-| Array | 4 |
+| Array | 5 |
 | Mathematics | 3 |
 
 ## Array
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%221979%22%2C%22topic%22%3A%22Array%22%7D -->
+- [Find Greatest Common Divisor of Array](https://leetcode.com/problems/find-greatest-common-divisor-of-array/)
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220238%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
