@@ -1,0 +1,27 @@
+class Solution {
+public:
+    int removeElement(vector<int>& nums, int val) {
+        if(nums.size()==0||(nums.size()==1&&nums[0]==val)){
+            return 0;
+        }
+        int left=0,right=nums.size()-1;
+        while(left<right){
+            while(nums[left]!=val&&left<nums.size()-1){
+                left++;
+            }
+            while(nums[right]==val&&right>0){
+                right--;
+            }
+            if(left<right){
+                nums[left]=nums[left]+nums[right];
+                nums[right]=nums[left]-nums[right];
+                nums[left]=nums[left]-nums[right];
+            }    
+        }
+        if(right==nums.size()-1){
+            return left+1;
+        }
+        cout << left << right << endl;
+        return left;
+    }
+};
