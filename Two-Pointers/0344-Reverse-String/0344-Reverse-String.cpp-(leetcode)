@@ -1,0 +1,13 @@
+class Solution {
+public:
+    void reverseString(vector<char>& s) {
+        int i=0;
+        char c;
+        while(i<s.size()/2){
+            c=s[i];
+            s[i]=s[s.size()-i-1];
+            s[s.size()-i-1]=c;
+            i++;
+        }
+    }
+};
