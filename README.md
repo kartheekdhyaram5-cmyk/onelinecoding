@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 11**
+**Total Solved: 12**
 
 | Topic | Solved |
 | --- | ---: |
@@ -10,6 +10,7 @@
 | Stack | 1 |
 | Graph | 1 |
 | Mathematics | 3 |
+| Implementation | 1 |
 
 ## Array
 
@@ -51,5 +52,10 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220007%22%2C%22topic%22%3A%22Mathematics%22%7D -->
 - [Reverse Integer](https://leetcode.com/problems/reverse-integer/)
+
+## Implementation
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%2230508%22%2C%22topic%22%3A%22Implementation%22%7D -->
+- [Grading Students](https://www.hackerrank.com/challenges/grading/problem)
 
 <!-- DSA-GRINDHUB:END -->
