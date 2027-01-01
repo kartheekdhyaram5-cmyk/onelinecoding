@@ -2,7 +2,7 @@
 
 ## 📊 Progress
 
-**Total Solved: 12**
+**Total Solved: 13**
 
 | Topic | Solved |
 | --- | ---: |
@@ -11,6 +11,7 @@
 | Graph | 1 |
 | Mathematics | 3 |
 | Implementation | 1 |
+| Other | 1 |
 
 ## Array
 
@@ -57,5 +58,10 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%2230508%22%2C%22topic%22%3A%22Implementation%22%7D -->
 - [Grading Students](https://www.hackerrank.com/challenges/grading/problem)
+
+## Other
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22hackerrank%22%2C%22problemIdentifier%22%3A%222532%22%2C%22topic%22%3A%22Other%22%7D -->
+- [Solve Me First](https://www.hackerrank.com/challenges/solve-me-first/problem)
 
 <!-- DSA-GRINDHUB:END -->
