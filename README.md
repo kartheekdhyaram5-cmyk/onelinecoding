@@ -2,11 +2,12 @@
 
 ## 📊 Progress
 
-**Total Solved: 10**
+**Total Solved: 11**
 
 | Topic | Solved |
 | --- | ---: |
 | Array | 6 |
+| Stack | 1 |
 | Graph | 1 |
 | Mathematics | 3 |
 
@@ -29,6 +30,11 @@
 
 <!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220001%22%2C%22topic%22%3A%22Array%22%7D -->
 - [Two Sum](https://leetcode.com/problems/two-sum/)
+
+## Stack
+
+<!-- DSA-GRINDHUB:ENTRY %7B%22platform%22%3A%22leetcode%22%2C%22problemIdentifier%22%3A%220094%22%2C%22topic%22%3A%22Stack%22%7D -->
+- [Binary Tree Inorder Traversal](https://leetcode.com/problems/binary-tree-inorder-traversal/)
 
 ## Graph
 
